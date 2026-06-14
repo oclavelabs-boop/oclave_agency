@@ -1,0 +1,6 @@
+{
+  "name": "Oclave",
+  "description": "High-performance web development agency delivering sleek, performant digital experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
